@@ -1,16 +1,10 @@
-print("=== PLANOS DA ACADEMIA ===")
+print("=== CADASTRO DE ALUNOS ===")
 
-print("1 - Plano Basico: R$ 99,90")
-print("2 - Plano Premium: R$ 149,90")
-print("3 - Plano Gold: R$ 209,90")
+nome = input("Digite o nome do aluno: ")
+idade = input("Digite a idade do aluno: ")
+plano = input("Digite o plano contratado: ")
 
-opcao = input("Selecione um plano: ")
-
-if opcao == "1":
-    print("Plano Basico selecionado.")
-elif opcao == "2":
-    print("Plano Premium selecionado.")
-elif opcao == "3":
-    print("Plano Gold selecionado.")
-else:
-    print("Opcao invalida.")s
+print("\nAluno cadastrado com sucesso!")
+print("Nome:", nome)
+print("Idade:", idade)
+print("Plano:", plano)
